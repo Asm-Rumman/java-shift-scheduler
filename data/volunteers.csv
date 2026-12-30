@@ -1,0 +1,8 @@
+# Invented sample volunteers. skills and days are separated by semicolons.
+name,skills,days,max_hours
+Amina,cook;driver,MON;TUE;WED;SAT,10
+Bilal,driver;sorter,MON;WED;FRI;SAT,8
+Chitra,sorter;cook,TUE;WED;THU,9
+Dev,driver,MON;TUE;THU;FRI,6
+Elena,sorter;greeter,MON;TUE;FRI;SAT,12
+Farid,greeter;cook,WED;THU;SAT,7
