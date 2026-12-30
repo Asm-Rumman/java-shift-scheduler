@@ -1,0 +1,11 @@
+# Compiled classes
+out/
+*.class
+
+# Generated schedules
+*.out.csv
+
+# Editor files
+.vscode/
+.idea/
+*.iml
