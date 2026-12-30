@@ -1,0 +1,12 @@
+# Invented sample shifts for one week of a community food bank.
+id,day,start,end,role,slots
+S1,MON,08:00,12:00,sorter,2
+S2,MON,10:00,13:00,driver,1
+S3,TUE,09:00,13:00,cook,1
+S4,TUE,13:00,17:00,greeter,1
+S5,WED,08:00,12:00,sorter,1
+S6,WED,12:00,16:00,driver,2
+S7,THU,09:00,12:00,cook,1
+S8,FRI,10:00,14:00,sorter,1
+S9,SAT,09:00,13:00,greeter,2
+S10,SAT,09:00,12:00,driver,1
